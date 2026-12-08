@@ -38,11 +38,5 @@ jobs:
               else:
                   print("App is awake.")
                   page.wait_for_timeout(20_000)
-                  button.first.click()
-                  print("App was asleep; wake-up requested.")
-                  page.wait_for_timeout(90_000)
-              else:
-                  print("App is awake.")
-                  page.wait_for_timeout(20_000)
               browser.close()
           PY
